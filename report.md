@@ -1,15 +1,13 @@
-# Recipe links: run of 2026-11-29T17:51:50.697Z
+# Recipe links: run of 2026-12-02T10:52:57.137Z
 
 **Published.**
 
 - live recipes: 65; distinct live lines: 749
-- lines served with products: 678; lines marked not sold or not a shop item: 57
+- lines served with products: 675; lines marked not sold or not a shop item: 57
 - verdicts on record: 1604; planted products: 43
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 5 items, 10 planted; 1 attempt(s); passed
-- r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -59,7 +57,6 @@
 
 ### the product is not in the catalogue (33)
 
-- yogurt-plain product 743823
 - goat-cheese product 1174562
 - goat-pyramid product 1174562
 - black-pepper product 1102540
@@ -74,22 +71,23 @@
 - balsamic-cream product 1136442
 - tahini product 1570
 - tahini product 1400
+- rice product 1170124
 - rice product 724576
 - chickpeas-canned product 951381
 - breadcrumbs product 936327
 - pine-nuts product 719840
+- pistachio-roasted product 719773
+- pecans product 719822
 - mint product 2476
 - arugula product 1153353
 - vine-leaves-fresh product 1152727
-- potato product 2296
+- cherry-tomato product 1280898
 - cauliflower product 270839
 - apple product 719561
 - apple product 1274973
-- pear product 491
 - blackberry product 531
 - kiwi product 462
 - kiwi product 818336
-- kiwi product 692254
 - nectarine product 2580
 - peach product 499
 
@@ -118,6 +116,30 @@
 - פירות מקורמלים עם גלידה וניל: "3 אגסים" pear product 266369 (critic: 3 אגסים ~0.44 ק"ג אבל הוזמן 1 ק"ג במקום חצי קילו)
 - סלט כרובית עם חמוציות ושקדים: "2 ראשי כרובית" cauliflower product 248405 (picker: not named (ראש כרובית שלם; 3 פרחים חתוכים מראש, 18 קפואה, השאר כרוב))
 
+### a rule error (21)
+
+- spinach product 803 (member-category: in none of 61, 156)
+- spinach product 284476 (member-category: in none of 61, 156)
+- arugula product 751 (member-category: in none of 61, 156)
+- arugula product 284488 (member-category: in none of 61, 156)
+- zucchini product 869 (member-name: does not lead with "קישואים")
+- sweet-potato product 1111973 (member-name: does not lead with "בטטה")
+- red-onion product 1259127 (member-by-weight: provides by-weight but is sold as unit)
+- tomato-paste product 1183074 (member-category: in none of 300)
+- tomato-paste product 1002145 (member-category: in none of 300)
+- tomato-paste product 1137 (member-category: in none of 300)
+- lemon-juice-bottled product 1390 (member-category: in none of 300)
+- avocado-ripe product 503 (member-name: does not lead with "אבוקדו בשל")
+- avocado-ripe product 2984 (member-name: does not lead with "אבוקדו בשל")
+- chard product 2366 (member-category: in none of 61)
+- chard product 2474 (member-category: in none of 61)
+- chard product 961646 (member-category: in none of 61)
+- cream-cheese product 948478 (member-name: does not lead with "גבינת שמנת")
+- cream-cheese product 1228012 (member-name: does not lead with "גבינת שמנת")
+- pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 2000)
+- pear product 2802 (member-by-weight: is sold by weight (both): provides must be by-weight)
+- pomegranate product 34477 (member-category: in none of 35)
+
 ### the critic refused the order (18)
 
 - קישואים וזוקיני צלויים עם גבינת גרנה פדנו: "2 קישואים ירוק" zucchini product 613 (critic: השורה מבקשת קישוא ירוק, המוצר קישוא עגול)
@@ -139,33 +161,22 @@
 - סלט ירוקים ופיצוחים: "1 בקבוק של רוטב רימונים ודבש" honey product 1204967 (critic: דבש אינו תחליף לרוטב רימונים ודבש)
 - סלט ירוקים ופיצוחים: "1 בקבוק של רוטב רימונים ודבש" honey product 814706 (critic: דבש אינו תחליף לרוטב רימונים ודבש)
 
-### a rule error (12)
-
-- zucchini product 869 (member-name: does not lead with "קישואים")
-- sweet-potato product 1111973 (member-name: does not lead with "בטטה")
-- red-onion product 1259127 (member-by-weight: provides by-weight but is sold as unit)
-- anchovies product 1135444 (member-category: in none of 325)
-- anchovies product 1135455 (member-category: in none of 325)
-- avocado-ripe product 503 (member-name: does not lead with "אבוקדו בשל")
-- avocado-ripe product 2984 (member-name: does not lead with "אבוקדו בשל")
-- cream-cheese product 948478 (member-name: does not lead with "גבינת שמנת")
-- cream-cheese product 1228012 (member-name: does not lead with "גבינת שמנת")
-- pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 2000)
-- pear product 2802 (member-by-weight: is sold by weight (both): provides must be by-weight)
-- pomegranate product 34477 (member-category: in none of 35)
-
-### no product of the ingredient passed (12)
+### no product of the ingredient passed (16)
 
 - ניוקי ברוטב תרד קטיפתי עם ברוקולי ולימון: "צנוברים קלויים" pine-nuts (719840: member-gone)
 - בוראטה ואפרסקים צרובים של קיץ: "אפרסקים או נקטרינות של נוי השדה" peach (499: member-gone)
 - עוגת גבינה מקושטת בפירות הארץ: "פירות יער, ענבים בצבעים, קיווי, משמשים, נקטרינות" nectarine (2580: member-gone)
 - עלי גפן, פלפלונים ובצלים: "30 עלי גפן טריים" vine-leaves-fresh (1152727: member-gone)
-- רושטי עם תרד מוקפץ וביצת עין: "8 יחידות אנשובי (לא חובה)" anchovies (1135444: rule)
+- עלי גפן, פלפלונים ובצלים: "1 כף רסק עגבניות" tomato-paste (1183074: rule)
+- קראמבל תפוח בדבש: "1/4 כוס מיץ לימון 100% טבעי "יד מרדכי"" lemon-juice-bottled (1390: rule)
+- קרפצ'יו סלק בתיבול דבש ובלסמי: "2 כפות אגוזי לוז או פקאן קלויים וקצוצים" pecans (one option of an "any" line: 719822: member-gone)
 - סלט חסות וגבינת בושה: "1 אפרסק" peach (499: member-gone)
 - סלט חסות וגבינת בושה: "גליל גבינת בושה" goat-pyramid (1174562: member-gone)
 - סלט חסות וגבינת בושה: "4 דובדבנים" cherry (no members)
+- טארט פטריות, מנגולד וגבינות: "1 צרור עלי מנגולד" chard (2366: rule)
 - עוגת דבש חגיגית מקושטת בפירות טריים: "תאנים / נקטרינה / אפרסק / תפוח ירוק" nectarine (one option of an "any" line: 2580: member-gone)
 - עוגת גבינה ופירות: "דובדבנים" cherry (no members)
+- סלט שומר ותפוזים: "1/4 כוס פיסטוק קלוי קצוץ" pistachio-roasted (719773: member-gone)
 - בצלים ממולאים בשר ומקורמלים בתנור: "שליש כוס צנוברים" pine-nuts (719840: member-gone)
 - פירות מקורמלים עם גלידה וניל: "4 אפרסקים" peach (499: member-gone)
 
