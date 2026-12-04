@@ -9786,6 +9786,21 @@
        "amount": 250,
        "unit": "g"
       }
+     },
+     {
+      "id": "505",
+      "name": "תות שדה של נוי מארז גדול",
+      "sale": {
+       "pricingType": "unit",
+       "isPack": true,
+       "isHalf": false,
+       "showPriceBy": "כ-500 גרם במארז"
+      },
+      "variant": "של נוי מארז גדול",
+      "provides": {
+       "amount": 500,
+       "unit": "g"
+      }
      }
     ],
     "aliases": [
@@ -29793,7 +29808,7 @@
   },
   "[\"500 גרם תותים של נוי\",\"strawberry\",\"500g\",\"all\",0]#279635": {
    "h": "sbn6ud9qif.1aq8nwoajmu",
-   "at": "2026-11-08T19:31:17.172Z",
+   "at": "2026-12-04T17:58:52.172Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29809,7 +29824,7 @@
   },
   "[\"1 ק\\\"ג תותים\",\"strawberry\",\"1000g\",\"all\",0]#279635": {
    "h": "1752oqkcuae.2bavjewsgpg",
-   "at": "2026-11-08T19:31:17.172Z",
+   "at": "2026-12-04T17:58:52.172Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29825,7 +29840,7 @@
   },
   "[\"תותים טריים\",\"strawberry\",\"to-taste\",\"all\",0]#279635": {
    "h": "w5ezsyw95p.kll4l7jf3z",
-   "at": "2026-11-08T19:31:17.172Z",
+   "at": "2026-12-04T17:58:52.172Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29841,7 +29856,7 @@
   },
   "[\"סלסלת תות שדה של נוי\",\"strawberry\",\"250g\",\"all\",0]#279635": {
    "h": "1xklpzes0kn.c0c49ucgdk",
-   "at": "2026-11-08T19:31:17.172Z",
+   "at": "2026-12-04T17:58:52.172Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29857,7 +29872,7 @@
   },
   "[\"850 גרם תותים אדומים בשלים וחצויים\",\"strawberry\",\"850g\",\"all\",0]#279635": {
    "h": "253hbnbvuo3.g5a8ltsbf4",
-   "at": "2026-11-08T19:31:17.172Z",
+   "at": "2026-12-04T17:58:52.172Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29873,7 +29888,7 @@
   },
   "[\"1/2 חבילת תותים חצויים לעיטור\",\"strawberry\",\"125g\",\"all\",0]#279635": {
    "h": "195a5nuu0rq.1a70d7nd5rx",
-   "at": "2026-11-08T19:31:17.172Z",
+   "at": "2026-12-04T17:58:52.172Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -30370,6 +30385,54 @@
    "std": 2,
    "picker": true,
    "critic": true
+  },
+  "[\"500 גרם תותים של נוי\",\"strawberry\",\"500g\",\"all\",0]#505": {
+   "h": "6ic48o7jeo.u0naqan56r",
+   "at": "2026-12-04T17:58:52.172Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
+  },
+  "[\"1/2 חבילת תותים חצויים לעיטור\",\"strawberry\",\"125g\",\"all\",0]#505": {
+   "h": "164qajutvbw.26j3xur98t7",
+   "at": "2026-12-04T17:58:52.172Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
+  },
+  "[\"תותים טריים\",\"strawberry\",\"to-taste\",\"all\",0]#505": {
+   "h": "1g1ipayclib.27d63nvjf60",
+   "at": "2026-12-04T17:58:52.172Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
+  },
+  "[\"1 ק\\\"ג תותים\",\"strawberry\",\"1000g\",\"all\",0]#505": {
+   "h": "242rdx6ftbr.2d750xiiyni",
+   "at": "2026-12-04T17:58:52.172Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
+  },
+  "[\"850 גרם תותים אדומים בשלים וחצויים\",\"strawberry\",\"850g\",\"all\",0]#505": {
+   "h": "rjqwgweedx.1dcqdn8ryhd",
+   "at": "2026-12-04T17:58:52.172Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
+  },
+  "[\"סלסלת תות שדה של נוי\",\"strawberry\",\"250g\",\"all\",0]#505": {
+   "h": "12pix1uyvr1.9cnyz3gdi7",
+   "at": "2026-12-04T17:58:52.172Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
   }
  },
  "plants": [
@@ -30590,9 +30653,9 @@
   }
  ],
  "meta": {
-  "catalogSize": 1788,
+  "catalogSize": 1797,
   "recipeCount": 65,
-  "at": "2026-12-02T10:52:57.137Z"
+  "at": "2026-12-04T17:58:52.172Z"
  },
  "skipped": {}
 }
