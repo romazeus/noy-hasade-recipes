@@ -1,15 +1,15 @@
-# Recipe links: run of 2026-12-06T17:09:17.638Z
+# Recipe links: run of 2026-12-09T05:45:11.112Z
 
 **Published.**
 
 - live recipes: 65; distinct live lines: 749
-- lines served with products: 667; lines marked not sold or not a shop item: 57
-- verdicts on record: 1611; planted products: 43
+- lines served with products: 665; lines marked not sold or not a shop item: 57
+- verdicts on record: 1614; planted products: 43
 
 ## The judges, proven on planted errors
 
 - r1-picker-01: 8 items, 11 planted; 1 attempt(s); passed
-- r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
+- r1-critic-01: 15 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -57,7 +57,7 @@
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1239256 (critic: השורה מבקשת מלח דק, מלדון הוא פתיתים)
 - … 35 more
 
-### the product is not in the catalogue (38)
+### the product is not in the catalogue (39)
 
 - goat-cheese product 1174562
 - goat-pyramid product 1174562
@@ -83,14 +83,15 @@
 - walnuts product 718935
 - pistachio-roasted product 719773
 - pecans product 719822
+- pumpkin-seeds product 719648
 - mint product 2476
-- arugula product 1153353
 - vine-leaves-fresh product 1152727
 - cherry-tomato product 1280898
 - cauliflower product 270839
 - apple product 557
 - apple product 719561
 - apple product 1274973
+- pear product 2802
 - blackberry product 531
 - kiwi product 462
 - kiwi product 818336
@@ -98,7 +99,7 @@
 - peach product 499
 - strawberry product 486215
 
-### no product of the ingredient passed (24)
+### no product of the ingredient passed (26)
 
 - ניוקי ברוטב תרד קטיפתי עם ברוקולי ולימון: "צנוברים קלויים" pine-nuts (719840: member-gone)
 - בוראטה ואפרסקים צרובים של קיץ: "אפרסקים או נקטרינות של נוי השדה" peach (499: member-gone)
@@ -121,11 +122,13 @@
 - בצלים ממולאים בשר ומקורמלים בתנור: "שליש כוס צנוברים" pine-nuts (719840: member-gone)
 - פירות מקורמלים עם גלידה וניל: "4 אפרסקים" peach (499: member-gone)
 - סלט כרוב לבן שקדים ושומשום קלוי: "שקדים פרוסים" almonds-sliced (719922: member-gone)
+- סלט גזרים צבעונים: "50 גרם גרעיני דלעת" pumpkin-seeds (719648: member-gone)
 - סלט כרובית עם חמוציות ושקדים: "שליש כוס שקדים קלופים" almonds-sliced (719922: member-gone)
 - סלט סלק ותפוחי עץ: "50 גרם אגוזי מלך" walnuts (718935: member-gone)
 - סלט ירוקים ופיצוחים: "50 גרם אגוזי מלך" walnuts (718935: member-gone)
+- סלט ירוקים ופיצוחים: "50 גרם גרעיני דלעת קלופים" pumpkin-seeds (719648: member-gone)
 
-### judged wrong twice: blocked for good (22)
+### judged wrong twice: blocked for good (23)
 
 - מגולגלות חציל במילוי ריקוטה ברוטב עגבניות עשיר: "1-2 חצילים יפים ומוצקים של נוי השדה" eggplant product 867 (critic: חצילונים קטנים למגולגלות של חצילים יפים, וכמות מוטלת בספק)
 - חציל צרוב עם טחינה ירוקה וסלט ירקות ישראלי: "2 חצילים בינוניים" eggplant product 867 (critic: 2 מארזי חצילונים במקום 2 חצילים, כמות לא ברורה)
@@ -147,10 +150,11 @@
 - קבב דג ברמונדי ישראלי על אפונה וקישואים: "1 כפית מלח דק" salt product 1221575 (picker: not named (מלח דק בלבד))
 - קבב דג ברמונדי ישראלי על אפונה וקישואים: "150 גרם אפונה" peas-frozen product 1777 (critic: אפונה משומרת, ככל הנראה המנה צריכה אפונה טרייה או קפואה, לא בטוח)
 - קבב דג ברמונדי ישראלי על אפונה וקישואים: "150 גרם אפונה" peas-frozen product 1183546 (critic: אפונה של יכין היא שימורים, צורה אחרת)
+- מרק עגבניות: "1 ק"ג עגבניות בשלות" tomato product 694 (critic: קילו מכוסה במארז אחד, היה צריך להיכנס לכפתור)
 - פירות מקורמלים עם גלידה וניל: "3 אגסים" pear product 266369 (critic: 3 אגסים ~0.44 ק"ג אבל הוזמן 1 ק"ג במקום חצי קילו)
 - סלט כרובית עם חמוציות ושקדים: "2 ראשי כרובית" cauliflower product 248405 (picker: not named (ראש כרובית שלם; 3 פרחים חתוכים מראש, 18 קפואה, השאר כרוב))
 
-### a rule error (20)
+### a rule error (19)
 
 - spinach product 803 (member-category: in none of 61, 156)
 - spinach product 284476 (member-category: in none of 61, 156)
@@ -170,10 +174,9 @@
 - cream-cheese product 948478 (member-name: does not lead with "גבינת שמנת")
 - cream-cheese product 1228012 (member-name: does not lead with "גבינת שמנת")
 - pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 2000)
-- pear product 2802 (member-by-weight: is sold by weight (both): provides must be by-weight)
 - pomegranate product 34477 (member-category: in none of 35)
 
-### the critic refused the order (18)
+### the critic refused the order (17)
 
 - קישואים וזוקיני צלויים עם גבינת גרנה פדנו: "2 קישואים ירוק" zucchini product 613 (critic: השורה מבקשת קישוא ירוק, המוצר קישוא עגול)
 - לביבות תפוחי אדמה עם קרם פטה ותותים: "2 כפיות רוטב בלסמי" balsamic-vinegar product 1386 (critic: רוטב בלסמי אינו חומץ בלסמי, צריך סימון תחליף)
@@ -183,7 +186,6 @@
 - שטרודל גבינה ותפוחים עם קצפת ופירות יער: "250 גרם מיקס פירות יער" raspberry-red product 2588 (critic: השורה מבקשת מיקס פירות יער, פטל טרי לבד אינו המצרך ולא מסומן תחליף)
 - עוגת גבינה ופירות: "100 גרם חמאה ללא מלח מומסת" butter product 274987 (critic: השורה מבקשת חמאה ללא מלח, חמאה רכה למריחה לא מוכחת ללא מלח)
 - בצלים ממולאים בשר ומקורמלים בתנור: "קופסא עגבניות מרוסקות" tomatoes-crushed product 1002157 (critic: עגבניות חתוכות דק (פולפה) במקום מרוסקות בלי סימון תחליף)
-- מרק עגבניות: "1 ק"ג עגבניות בשלות" tomato product 694 (critic: קילו מכוסה במארז אחד, היה צריך להיכנס לכפתור)
 - סלט גזרים צבעונים: "רוטב דבש" honey product 1219228 (critic: רוטב דבש אינו דבש, צריך סימון תחליף)
 - סלט גזרים צבעונים: "רוטב דבש" honey product 858719 (critic: השורה היא רוטב דבש, לא דבש)
 - סלט גזרים צבעונים: "רוטב דבש" honey product 1204967 (critic: השורה היא רוטב דבש, לא דבש; אין כמות)
@@ -232,3 +234,21 @@
 - קורט אגוז מוסקט: רושטי עם תרד מוקפץ וביצת עין, פולנטה עם אספרגוס ופטריות
 - רבע כוס שומשום: סלט כרוב לבן שקדים ושומשום קלוי
 - שערות חלבה: עוגה בחושה עם שמן זית וחלווה
+
+## Products a picker named that are not members (for the next proposal)
+
+- pear "3 אגסים": 1255683 מיקס אגסים
+- tomato "1 עגבנייה קלופה וקצוצה": 3015 עגבניות שרי צהוב
+- tomato "1 עגבנייה קלופה וקצוצה": 2298 עגבניות שרי כתום
+- tomato "1 עגבנייה קלופה וקצוצה": 22512 עגבניות שרי וויטני
+- tomato "1 עגבנייה קלופה וקצוצה": 2574 עגבניות שרי מיקס
+- tomato "1 עגבנייה קלופה וקצוצה": 2560 עגבניות שרי מנומר
+- tomato "1 עגבנייה קלופה וקצוצה": 2558 עגבניות שרי תמר
+- tomato "1 עגבנייה קלופה וקצוצה": 323706 עגבניות "בלה" ליקופן משק רייס
+- tomato "1 ק"ג עגבניות בשלות": 323706 עגבניות "בלה" ליקופן משק רייס
+- tomato "1 ק"ג עגבניות בשלות": 2574 עגבניות שרי מיקס
+- tomato "1 ק"ג עגבניות בשלות": 2560 עגבניות שרי מנומר
+- tomato "1 ק"ג עגבניות בשלות": 3015 עגבניות שרי צהוב
+- tomato "1 ק"ג עגבניות בשלות": 22512 עגבניות שרי וויטני
+- tomato "1 ק"ג עגבניות בשלות": 2558 עגבניות שרי תמר
+- tomato "1 ק"ג עגבניות בשלות": 2298 עגבניות שרי כתום

@@ -6903,7 +6903,7 @@
     "members": [
      {
       "id": "589",
-      "name": "עגבניות ישראליות",
+      "name": "עגבניות אשכולות",
       "sale": {
        "pricingType": "both",
        "isPack": false,
@@ -6942,6 +6942,18 @@
       "override": {
        "provides": "מארז של כ-1.4 ק\"ג: כ-10 עגבניות"
       }
+     },
+     {
+      "id": "272848",
+      "name": "עגבניות טורי",
+      "sale": {
+       "pricingType": "both",
+       "isPack": false,
+       "isHalf": false,
+       "showPriceBy": ""
+      },
+      "variant": "טורי",
+      "provides": "by-weight"
      }
     ],
     "rejected": [
@@ -8434,6 +8446,11 @@
       "id": "645",
       "name": "כרוב סיני",
       "reason": "כרוב סיני, לא כרובית"
+     },
+     {
+      "id": "560497",
+      "name": "כרוב בלאדי למילוי",
+      "reason": "כרוב למילוי, לא כרובית"
      }
     ]
    },
@@ -9285,6 +9302,18 @@
       "override": {
        "provides": "מארז של כ-1.3 ק\"ג: כ-6 אגסים"
       }
+     },
+     {
+      "id": "493",
+      "name": "אגס אדום",
+      "sale": {
+       "pricingType": "both",
+       "isPack": false,
+       "isHalf": false,
+       "showPriceBy": "(יבוא ארה\"ב)"
+      },
+      "variant": "אדום",
+      "provides": "by-weight"
      }
     ],
     "rejected": []
@@ -18848,25 +18877,28 @@
    "std": 2
   },
   "[\"1 עגבנייה קלופה וקצוצה\",\"tomato\",\"1count\",\"all\",0]#589": {
-   "h": "1bpiybkua7n.1bex6judc8o",
-   "at": "2026-10-08T19:31:08.750Z",
+   "h": "19x3u23ufyy.xtr879uste",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
+   "std": 2,
    "picker": true,
    "critic": true
   },
   "[\"1 עגבנייה קלופה וקצוצה\",\"tomato\",\"1count\",\"all\",0]#682": {
    "h": "293zu1ksudz.1o29p6y6eaj",
-   "at": "2026-10-08T19:31:08.750Z",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
    "picker": true,
-   "critic": true
+   "critic": true,
+   "std": 2
   },
   "[\"1 עגבנייה קלופה וקצוצה\",\"tomato\",\"1count\",\"all\",0]#694": {
    "h": "17dn2pejbud.1awo4obpyp2",
-   "at": "2026-10-08T19:31:08.750Z",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
    "picker": true,
-   "critic": true
+   "critic": true,
+   "std": 2
   },
   "[\"210 גרם קמח חיטה 70%\",\"flour\",\"210g\",\"all\",0]#18812": {
    "h": "1q4mp9fx2k2.emsge2p6ou",
@@ -22058,16 +22090,16 @@
    "critic": true
   },
   "[\"1 ק\\\"ג עגבניות בשלות\",\"tomato\",\"1000g\",\"all\",0]#589": {
-   "h": "19kvksh6j18.263pqm0zo7p",
-   "at": "2026-10-11T16:58:10.356Z",
+   "h": "24yi8n4iub9.21rzcvmu2nu",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
+   "std": 2,
    "picker": true,
-   "critic": true,
-   "std": 2
+   "critic": true
   },
   "[\"1 ק\\\"ג עגבניות בשלות\",\"tomato\",\"1000g\",\"all\",0]#682": {
    "h": "da1on275yy.176ofyavfpa",
-   "at": "2026-10-11T16:58:10.356Z",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
    "picker": true,
    "critic": true,
@@ -22075,8 +22107,8 @@
   },
   "[\"1 ק\\\"ג עגבניות בשלות\",\"tomato\",\"1000g\",\"all\",0]#694": {
    "h": "8uj1fkdzu4.q1p9fch4rr",
-   "at": "2026-10-11T16:58:10.356Z",
-   "strikes": 1,
+   "at": "2026-12-09T05:45:11.112Z",
+   "strikes": 2,
    "std": 2,
    "picker": true,
    "critic": false,
@@ -24650,7 +24682,7 @@
   },
   "[\"3 אגסים\",\"pear\",\"3count\",\"all\",0]#456": {
    "h": "b5y3qgox56.1pv13rfyuva",
-   "at": "2026-11-25T02:30:17.202Z",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -24658,8 +24690,8 @@
   },
   "[\"3 אגסים\",\"pear\",\"3count\",\"all\",0]#266369": {
    "h": "28u5i8zm72i.qcswposp5u",
-   "at": "2026-11-25T02:30:17.202Z",
-   "strikes": 4,
+   "at": "2026-12-09T05:45:11.112Z",
+   "strikes": 5,
    "std": 2,
    "picker": true,
    "critic": false,
@@ -24667,7 +24699,7 @@
   },
   "[\"3 אגסים\",\"pear\",\"3count\",\"all\",0]#2990": {
    "h": "oil24pgqyz.vorj04iu1x",
-   "at": "2026-11-25T02:30:17.202Z",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29307,7 +29339,7 @@
   },
   "[\"3 אגסים\",\"pear\",\"3count\",\"all\",0]#491": {
    "h": "h48e2ltkxi.21e6qrzaiys",
-   "at": "2026-10-20T17:11:48.446Z",
+   "at": "2026-12-09T05:45:11.112Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -30453,6 +30485,30 @@
    "std": 2,
    "picker": true,
    "critic": true
+  },
+  "[\"3 אגסים\",\"pear\",\"3count\",\"all\",0]#493": {
+   "h": "2gas1wtsyxh.1aqw1zwgnra",
+   "at": "2026-12-09T05:45:11.112Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
+  },
+  "[\"1 עגבנייה קלופה וקצוצה\",\"tomato\",\"1count\",\"all\",0]#272848": {
+   "h": "3sj2xmviue.2416jtxql2j",
+   "at": "2026-12-09T05:45:11.112Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
+  },
+  "[\"1 ק\\\"ג עגבניות בשלות\",\"tomato\",\"1000g\",\"all\",0]#272848": {
+   "h": "21i8t4hg5yu.24782mm8hlo",
+   "at": "2026-12-09T05:45:11.112Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
   }
  },
  "plants": [
@@ -30673,9 +30729,9 @@
   }
  ],
  "meta": {
-  "catalogSize": 1789,
+  "catalogSize": 1787,
   "recipeCount": 65,
-  "at": "2026-12-06T17:09:17.638Z"
+  "at": "2026-12-09T05:45:11.112Z"
  },
  "skipped": {}
 }
