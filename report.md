@@ -1,15 +1,15 @@
-# Recipe links: run of 2026-12-09T05:45:11.112Z
+# Recipe links: run of 2026-12-11T20:53:10.333Z
 
 **Published.**
 
 - live recipes: 65; distinct live lines: 749
 - lines served with products: 665; lines marked not sold or not a shop item: 57
-- verdicts on record: 1614; planted products: 43
+- verdicts on record: 1615; planted products: 43
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 8 items, 11 planted; 1 attempt(s); passed
-- r1-critic-01: 15 items, 10 planted; 1 attempt(s); passed
+- r1-picker-01: 7 items, 11 planted; 1 attempt(s); passed
+- r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -234,21 +234,3 @@
 - קורט אגוז מוסקט: רושטי עם תרד מוקפץ וביצת עין, פולנטה עם אספרגוס ופטריות
 - רבע כוס שומשום: סלט כרוב לבן שקדים ושומשום קלוי
 - שערות חלבה: עוגה בחושה עם שמן זית וחלווה
-
-## Products a picker named that are not members (for the next proposal)
-
-- pear "3 אגסים": 1255683 מיקס אגסים
-- tomato "1 עגבנייה קלופה וקצוצה": 3015 עגבניות שרי צהוב
-- tomato "1 עגבנייה קלופה וקצוצה": 2298 עגבניות שרי כתום
-- tomato "1 עגבנייה קלופה וקצוצה": 22512 עגבניות שרי וויטני
-- tomato "1 עגבנייה קלופה וקצוצה": 2574 עגבניות שרי מיקס
-- tomato "1 עגבנייה קלופה וקצוצה": 2560 עגבניות שרי מנומר
-- tomato "1 עגבנייה קלופה וקצוצה": 2558 עגבניות שרי תמר
-- tomato "1 עגבנייה קלופה וקצוצה": 323706 עגבניות "בלה" ליקופן משק רייס
-- tomato "1 ק"ג עגבניות בשלות": 323706 עגבניות "בלה" ליקופן משק רייס
-- tomato "1 ק"ג עגבניות בשלות": 2574 עגבניות שרי מיקס
-- tomato "1 ק"ג עגבניות בשלות": 2560 עגבניות שרי מנומר
-- tomato "1 ק"ג עגבניות בשלות": 3015 עגבניות שרי צהוב
-- tomato "1 ק"ג עגבניות בשלות": 22512 עגבניות שרי וויטני
-- tomato "1 ק"ג עגבניות בשלות": 2558 עגבניות שרי תמר
-- tomato "1 ק"ג עגבניות בשלות": 2298 עגבניות שרי כתום
