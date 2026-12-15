@@ -1,19 +1,19 @@
-# Recipe links: run of 2026-12-11T20:53:10.333Z
+# Recipe links: run of 2026-12-15T05:07:59.369Z
 
 **Published.**
 
 - live recipes: 65; distinct live lines: 749
-- lines served with products: 665; lines marked not sold or not a shop item: 57
-- verdicts on record: 1615; planted products: 43
+- lines served with products: 664; lines marked not sold or not a shop item: 57
+- verdicts on record: 1617; planted products: 43
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 7 items, 11 planted; 1 attempt(s); passed
-- r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
+- r1-picker-01: 7 items, 10 planted; 1 attempt(s); passed
+- r1-critic-01: 13 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
-### the picker did not name the product (75)
+### the picker did not name the product (73)
 
 - ניוקי ברוטב תרד קטיפתי עם ברוקולי ולימון: "50 גרם חמאה" butter product 1077488 (picker: not named (חמאה; חצי שמנה וממרחי לורפק בחוץ))
 - ניוקי ברוטב תרד קטיפתי עם ברוקולי ולימון: "50 גרם חמאה" butter product 1077497 (picker: not named (חמאה; חצי שמנה וממרחי לורפק בחוץ))
@@ -55,9 +55,9 @@
 - סופגניית פבלובה: "95 גרם חמאה רכה" butter product 1077488 (picker: not named (חמאה אמיתית; לורפק הם ממרחים, Elle&Vire חצי שמנה מוטלת בספק, השאר חמאות אגוזים/מוצרים))
 - סופגניית פבלובה: "95 גרם חמאה רכה" butter product 1077497 (picker: not named (חמאה אמיתית; לורפק הם ממרחים, Elle&Vire חצי שמנה מוטלת בספק, השאר חמאות אגוזים/מוצרים))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1239256 (critic: השורה מבקשת מלח דק, מלדון הוא פתיתים)
-- … 35 more
+- … 33 more
 
-### the product is not in the catalogue (39)
+### the product is not in the catalogue (42)
 
 - goat-cheese product 1174562
 - goat-pyramid product 1174562
@@ -78,12 +78,15 @@
 - rice product 724576
 - chickpeas-canned product 951381
 - breadcrumbs product 936327
+- breadcrumbs product 1012902
 - pine-nuts product 719840
 - almonds-sliced product 719922
 - walnuts product 718935
 - pistachio-roasted product 719773
 - pecans product 719822
 - pumpkin-seeds product 719648
+- raisins product 719835
+- cranberries-sweet product 719694
 - mint product 2476
 - vine-leaves-fresh product 1152727
 - cherry-tomato product 1280898
@@ -96,10 +99,9 @@
 - kiwi product 462
 - kiwi product 818336
 - nectarine product 2580
-- peach product 499
-- strawberry product 486215
+- … 2 more
 
-### no product of the ingredient passed (26)
+### no product of the ingredient passed (28)
 
 - ניוקי ברוטב תרד קטיפתי עם ברוקולי ולימון: "צנוברים קלויים" pine-nuts (719840: member-gone)
 - בוראטה ואפרסקים צרובים של קיץ: "אפרסקים או נקטרינות של נוי השדה" peach (499: member-gone)
@@ -107,6 +109,8 @@
 - עוגת גבינה מקושטת בפירות הארץ: "פירות יער, ענבים בצבעים, קיווי, משמשים, נקטרינות" nectarine (2580: member-gone)
 - עלי גפן, פלפלונים ובצלים: "30 עלי גפן טריים" vine-leaves-fresh (1152727: member-gone)
 - עלי גפן, פלפלונים ובצלים: "1 כף רסק עגבניות" tomato-paste (1183074: rule)
+- כרוב ממולא: "3 כפות צימוקים בהירים" raisins (719835: member-gone)
+- קראמבל תפוח בדבש: "1/2 כוס אוכמניות או 1/4 כוס צימוקים" raisins (one option of an "any" line: 719835: member-gone)
 - קראמבל תפוח בדבש: "100 גרם אגוזים טחונים" walnuts (718935: member-gone)
 - קרפצ'יו סלק בתיבול דבש ובלסמי: "2 כפות אגוזי לוז או פקאן קלויים וקצוצים" pecans (one option of an "any" line: 719822: member-gone)
 - סלט חסות וגבינת בושה: "1 אפרסק" peach (499: member-gone)
@@ -234,3 +238,20 @@
 - קורט אגוז מוסקט: רושטי עם תרד מוקפץ וביצת עין, פולנטה עם אספרגוס ופטריות
 - רבע כוס שומשום: סלט כרוב לבן שקדים ושומשום קלוי
 - שערות חלבה: עוגה בחושה עם שמן זית וחלווה
+
+## Products a picker named that are not members (for the next proposal)
+
+- tomato "1 עגבנייה קלופה וקצוצה": 2298 עגבניות שרי כתום
+- tomato "1 עגבנייה קלופה וקצוצה": 2558 עגבניות שרי תמר
+- tomato "1 עגבנייה קלופה וקצוצה": 323706 עגבניות "בלה" ליקופן משק רייס
+- tomato "1 עגבנייה קלופה וקצוצה": 2574 עגבניות שרי מיקס
+- tomato "1 עגבנייה קלופה וקצוצה": 22512 עגבניות שרי וויטני
+- tomato "1 עגבנייה קלופה וקצוצה": 2560 עגבניות שרי מנומר
+- tomato "1 עגבנייה קלופה וקצוצה": 3015 עגבניות שרי צהוב
+- tomato "1 ק"ג עגבניות בשלות": 22512 עגבניות שרי וויטני
+- tomato "1 ק"ג עגבניות בשלות": 3015 עגבניות שרי צהוב
+- tomato "1 ק"ג עגבניות בשלות": 2558 עגבניות שרי תמר
+- tomato "1 ק"ג עגבניות בשלות": 323706 עגבניות "בלה" ליקופן משק רייס
+- tomato "1 ק"ג עגבניות בשלות": 2574 עגבניות שרי מיקס
+- tomato "1 ק"ג עגבניות בשלות": 2560 עגבניות שרי מנומר
+- tomato "1 ק"ג עגבניות בשלות": 2298 עגבניות שרי כתום
