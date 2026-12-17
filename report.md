@@ -1,4 +1,4 @@
-# Recipe links: run of 2026-12-15T05:07:59.369Z
+# Recipe links: run of 2026-12-17T02:25:16.282Z
 
 **Published.**
 
@@ -8,8 +8,8 @@
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 7 items, 10 planted; 1 attempt(s); passed
-- r1-critic-01: 13 items, 10 planted; 1 attempt(s); passed
+- r1-picker-01: 14 items, 10 planted; 1 attempt(s); passed
+- r1-critic-01: 21 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -57,8 +57,9 @@
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1239256 (critic: השורה מבקשת מלח דק, מלדון הוא פתיתים)
 - … 33 more
 
-### the product is not in the catalogue (42)
+### the product is not in the catalogue (44)
 
+- feta product 1104445
 - goat-cheese product 1174562
 - goat-pyramid product 1174562
 - black-pepper product 1102540
@@ -87,19 +88,18 @@
 - pumpkin-seeds product 719648
 - raisins product 719835
 - cranberries-sweet product 719694
-- mint product 2476
 - vine-leaves-fresh product 1152727
 - cherry-tomato product 1280898
 - cauliflower product 270839
 - apple product 557
 - apple product 719561
+- apple product 1056028
 - apple product 1274973
 - pear product 2802
 - blackberry product 531
 - kiwi product 462
 - kiwi product 818336
-- nectarine product 2580
-- … 2 more
+- … 4 more
 
 ### no product of the ingredient passed (28)
 
@@ -146,7 +146,7 @@
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 248405 (picker: not named (כרובית שלמה לטאבולה; מוקפא ופרחים חתוכים לא))
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 601 (critic: השורה מבקשת חצי כרובית, הכמות נקראה כ-1 יחידה)
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 248405 (picker: not named (כרובית שלמה לטאבולה; מוקפא ופרחים חתוכים לא))
-- טאבולה כרובית: "חצי כרובית סגולה" cauliflower product 248405 (picker: not named (כרובית שלמה כתחליף לכרובית סגולה; 9 פרחים חתוכים מראש, 12 קפואה לא לטאבולה))
+- טאבולה כרובית: "חצי כרובית סגולה" cauliflower product 248405 (picker: not named (כרובית רגילה כתחליף לסגולה; פרחים חתוכים וקפוא לא))
 - טאבולה כרובית: "2 כפות גדושות יוגורט" yogurt-plain product 936686 (picker: not named (יוגורט טבעי לא מתוק; בטעמים, קראנץ', שתיה וקולגן בחוץ))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1013023 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1221575 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
@@ -156,9 +156,9 @@
 - קבב דג ברמונדי ישראלי על אפונה וקישואים: "150 גרם אפונה" peas-frozen product 1183546 (critic: אפונה של יכין היא שימורים, צורה אחרת)
 - מרק עגבניות: "1 ק"ג עגבניות בשלות" tomato product 694 (critic: קילו מכוסה במארז אחד, היה צריך להיכנס לכפתור)
 - פירות מקורמלים עם גלידה וניל: "3 אגסים" pear product 266369 (critic: 3 אגסים ~0.44 ק"ג אבל הוזמן 1 ק"ג במקום חצי קילו)
-- סלט כרובית עם חמוציות ושקדים: "2 ראשי כרובית" cauliflower product 248405 (picker: not named (ראש כרובית שלם; 3 פרחים חתוכים מראש, 18 קפואה, השאר כרוב))
+- סלט כרובית עם חמוציות ושקדים: "2 ראשי כרובית" cauliflower product 248405 (picker: not named (כרובית טרייה שלמה; 21 פרחים חתוכים מראש, 10 קפוא))
 
-### a rule error (19)
+### a rule error (20)
 
 - spinach product 803 (member-category: in none of 61, 156)
 - spinach product 284476 (member-category: in none of 61, 156)
@@ -177,7 +177,8 @@
 - chard product 961646 (member-category: in none of 61)
 - cream-cheese product 948478 (member-name: does not lead with "גבינת שמנת")
 - cream-cheese product 1228012 (member-name: does not lead with "גבינת שמנת")
-- pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 2000)
+- pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 600)
+- pumpkin product 3013 (member-provides: provides 1000 g; the shop prints 800)
 - pomegranate product 34477 (member-category: in none of 35)
 
 ### the critic refused the order (17)
@@ -241,17 +242,6 @@
 
 ## Products a picker named that are not members (for the next proposal)
 
-- tomato "1 עגבנייה קלופה וקצוצה": 2298 עגבניות שרי כתום
-- tomato "1 עגבנייה קלופה וקצוצה": 2558 עגבניות שרי תמר
-- tomato "1 עגבנייה קלופה וקצוצה": 323706 עגבניות "בלה" ליקופן משק רייס
-- tomato "1 עגבנייה קלופה וקצוצה": 2574 עגבניות שרי מיקס
-- tomato "1 עגבנייה קלופה וקצוצה": 22512 עגבניות שרי וויטני
-- tomato "1 עגבנייה קלופה וקצוצה": 2560 עגבניות שרי מנומר
-- tomato "1 עגבנייה קלופה וקצוצה": 3015 עגבניות שרי צהוב
-- tomato "1 ק"ג עגבניות בשלות": 22512 עגבניות שרי וויטני
-- tomato "1 ק"ג עגבניות בשלות": 3015 עגבניות שרי צהוב
-- tomato "1 ק"ג עגבניות בשלות": 2558 עגבניות שרי תמר
-- tomato "1 ק"ג עגבניות בשלות": 323706 עגבניות "בלה" ליקופן משק רייס
-- tomato "1 ק"ג עגבניות בשלות": 2574 עגבניות שרי מיקס
-- tomato "1 ק"ג עגבניות בשלות": 2560 עגבניות שרי מנומר
-- tomato "1 ק"ג עגבניות בשלות": 2298 עגבניות שרי כתום
+- pumpkin "150 גרם דלעת": 125445 דלעת ספגטי
+- cabbage-white "2 כרוב לבן": 560497 כרוב בלאדי למילוי
+- pumpkin "כ-600 גרם דלעת": 125445 דלעת ספגטי

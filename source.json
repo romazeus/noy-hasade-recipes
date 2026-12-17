@@ -7232,7 +7232,7 @@
        "pricingType": "both",
        "isPack": false,
        "isHalf": false,
-       "showPriceBy": "כ-1 ק\"ג ליחידה"
+       "showPriceBy": "כ-800 גרם ליחידה"
       },
       "variant": "ערמונים",
       "provides": "by-weight"
@@ -7244,7 +7244,7 @@
        "pricingType": "unitaskg",
        "isPack": false,
        "isHalf": false,
-       "showPriceBy": "כ-2 ק\"ג ליחידה"
+       "showPriceBy": "כ-600 גרם ליחידה"
       },
       "variant": "אישית",
       "provides": {
@@ -7259,7 +7259,7 @@
        "pricingType": "unitaskg",
        "isPack": false,
        "isHalf": false,
-       "showPriceBy": "כ-900 גרם ליחידה"
+       "showPriceBy": "כ-800 גרם ליחידה"
       },
       "variant": "יפנית",
       "provides": {
@@ -7290,7 +7290,7 @@
        "pricingType": "unitaskg",
        "isPack": false,
        "isHalf": false,
-       "showPriceBy": "כ-900 גרם ליחידה"
+       "showPriceBy": "כ-800 גרם ליחידה"
       },
       "variant": "רגיל",
       "provides": {
@@ -8322,7 +8322,7 @@
        "pricingType": "unitaskg",
        "isPack": false,
        "isHalf": false,
-       "showPriceBy": "כ-1.3 ק\"ג ליחידה"
+       "showPriceBy": "כ-2.6 ק\"ג ליחידה"
       },
       "variant": "רגיל",
       "provides": {
@@ -8421,7 +8421,7 @@
        "pricingType": "unitaskg",
        "isPack": false,
        "isHalf": false,
-       "showPriceBy": "כ-1.3 ק\"ג ליחידה"
+       "showPriceBy": "כ-1 ק\"ג ליחידה"
       },
       "variant": "רגיל",
       "provides": {
@@ -8500,6 +8500,21 @@
       "id": "672",
       "name": "צנון",
       "reason": "צנון (לבן, גדול) אינו צנונית: ירק אחר"
+     },
+     {
+      "id": "4928",
+      "name": "צנון יפני - דייקון",
+      "reason": "צנון יפני (דייקון) אינו צנונית: ירק אחר"
+     },
+     {
+      "id": "301436",
+      "name": "צנון שחור",
+      "reason": "צנון שחור אינו צנונית: ירק אחר"
+     },
+     {
+      "id": "1294451",
+      "name": "צנון לבן",
+      "reason": "צנון לבן אינו צנונית: ירק אחר"
      }
     ]
    },
@@ -9222,7 +9237,7 @@
      },
      {
       "id": "856206",
-      "name": "תפוח עץ גאלה",
+      "name": "תפוח עץ גאלה \"בראשית\"",
       "sale": {
        "pricingType": "both",
        "isPack": false,
@@ -21122,8 +21137,8 @@
    "critic": true
   },
   "[\"2 דלעת יפנית\",\"pumpkin-japanese\",\"2count\",\"all\",0]#3013": {
-   "h": "w53do35a0s.1vzpirmdasc",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "3ae72lr7bv.2a3ftzomnz1",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -21583,7 +21598,7 @@
   },
   "[\"כ-600 גרם דלעת\",\"pumpkin\",\"600g\",\"all\",0]#615": {
    "h": "23k0e6jagma.1iaoaj8axi",
-   "at": "2026-11-25T02:30:17.202Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -23291,7 +23306,7 @@
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#444": {
    "h": "102n9ngtd6e.n82z8wevb3",
-   "at": "2026-12-11T20:53:10.333Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "picker": true,
    "critic": true,
@@ -23299,7 +23314,7 @@
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#446": {
    "h": "1ze62t8lfpp.1jiai8bihga",
-   "at": "2026-12-11T20:53:10.333Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "picker": true,
    "critic": true,
@@ -23323,7 +23338,7 @@
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#533": {
    "h": "13nxd3uvrk1.jonxxr40sd",
-   "at": "2026-12-11T20:53:10.333Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "picker": true,
    "critic": true,
@@ -23331,7 +23346,7 @@
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#514693": {
    "h": "1owuqt3vvy8.1ctpr76zm1l",
-   "at": "2026-12-11T20:53:10.333Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "picker": true,
    "critic": true,
@@ -23339,7 +23354,7 @@
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#601491": {
    "h": "1dhbf0pwxez.1l1wdihcd2u",
-   "at": "2026-12-11T20:53:10.333Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "picker": true,
    "critic": true,
@@ -24586,7 +24601,7 @@
   },
   "[\"150 גרם דלעת\",\"pumpkin\",\"150g\",\"all\",0]#615": {
    "h": "1f484k73pfc.1ptyrll6ado",
-   "at": "2026-11-25T02:30:17.202Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -25616,8 +25631,8 @@
    "critic": true
   },
   "[\"2 כרוב לבן\",\"cabbage-white\",\"2count\",\"all\",0]#639": {
-   "h": "1p5hed0oyw9.axhskr4zda",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "yfwxau1d70.8b09kgltzb",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -25625,7 +25640,7 @@
   },
   "[\"2 כרוב לבן\",\"cabbage-white\",\"2count\",\"all\",0]#2470": {
    "h": "2b29dau6h52.pxp4dgpxdm",
-   "at": "2026-11-25T02:30:17.202Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "picker": true,
    "critic": true,
@@ -27005,11 +27020,11 @@
   },
   "[\"חצי כרובית סגולה\",\"cauliflower\",\"0.5count\",\"all\",1]#248405": {
    "h": "1zoxgxhnxzm.20k2uhyhwsy",
-   "at": "2026-11-18T21:57:49.895Z",
-   "strikes": 4,
+   "at": "2026-12-17T02:25:16.282Z",
+   "strikes": 5,
    "std": 2,
    "picker": false,
-   "why": "picker: not named (כרובית שלמה כתחליף לכרובית סגולה; 9 פרחים חתוכים מראש, 12 קפואה לא לטאבולה)",
+   "why": "picker: not named (כרובית רגילה כתחליף לסגולה; פרחים חתוכים וקפוא לא)",
    "critic": true
   },
   "[\"1 שמנת לבישול 15%\",\"cream-cooking-15\",\"250ml\",\"all\",0]#1971": {
@@ -27872,11 +27887,11 @@
   },
   "[\"2 ראשי כרובית\",\"cauliflower\",\"2count\",\"all\",0]#248405": {
    "h": "8jajzedhor.28iqiel1c09",
-   "at": "2026-11-18T21:57:49.895Z",
-   "strikes": 4,
+   "at": "2026-12-17T02:25:16.282Z",
+   "strikes": 5,
    "std": 2,
    "picker": false,
-   "why": "picker: not named (ראש כרובית שלם; 3 פרחים חתוכים מראש, 18 קפואה, השאר כרוב)",
+   "why": "picker: not named (כרובית טרייה שלמה; 21 פרחים חתוכים מראש, 10 קפוא)",
    "critic": true
   },
   "[\"בצל סגול\",\"red-onion\",\"1count\",\"all\",0]#1259127": {
@@ -28876,24 +28891,24 @@
    "critic": true
   },
   "[\"כ-600 גרם דלעת\",\"pumpkin\",\"600g\",\"all\",0]#617": {
-   "h": "29uwp0gr1s3.1ffbmb1by6u",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "ixnmou74h0.10vbat5ee7b",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
    "critic": true
   },
   "[\"כ-600 גרם דלעת\",\"pumpkin\",\"600g\",\"all\",0]#3007": {
-   "h": "1d26tbaonsb.1blsxe2krk1",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "13bft9atvc4.l1vtjamtiw",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
    "critic": true
   },
   "[\"כ-600 גרם דלעת\",\"pumpkin\",\"600g\",\"all\",0]#3013": {
-   "h": "1av2bnskf2x.y7knsvyt6z",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "2fvm9tnazbm.297xcg27pa6",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29159,24 +29174,24 @@
    "std": 2
   },
   "[\"150 גרם דלעת\",\"pumpkin\",\"150g\",\"all\",0]#617": {
-   "h": "2cbfggczx9y.1mzhgwkx213",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "3qd9f1hvwd.1oezilrvxc5",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
    "critic": true
   },
   "[\"150 גרם דלעת\",\"pumpkin\",\"150g\",\"all\",0]#3007": {
-   "h": "1are3b08mjo.2cnjq66t2le",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "14lhvq6wl96.ozndeioajs",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
    "critic": true
   },
   "[\"150 גרם דלעת\",\"pumpkin\",\"150g\",\"all\",0]#3013": {
-   "h": "1kc9hrqwah.z9xbic5ttw",
-   "at": "2026-11-25T02:30:17.202Z",
+   "h": "vtljsaicyd.tvvj8ez48j",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29807,8 +29822,8 @@
    "critic": true
   },
   "[\"חצי כרובית סגולה\",\"cauliflower\",\"0.5count\",\"all\",1]#601": {
-   "h": "1lzon6n3c51.1oqixhj0d",
-   "at": "2026-11-18T21:57:49.895Z",
+   "h": "1gp5io23m2q.w368swa3qi",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -29832,8 +29847,8 @@
    "why": "critic: השורה מבקשת חצי כרובית, הכמות נקראה כ-1 יחידה"
   },
   "[\"2 ראשי כרובית\",\"cauliflower\",\"2count\",\"all\",0]#601": {
-   "h": "21mb41ngl2f.ndzyhvhpo0",
-   "at": "2026-11-18T21:57:49.895Z",
+   "h": "zgzm82nzor.1sgnxqwq5sv",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -30453,7 +30468,7 @@
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#442": {
    "h": "w73x7awfq8.1toqvt12zyy",
-   "at": "2026-12-11T20:53:10.333Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -30508,8 +30523,8 @@
    "critic": true
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#856206": {
-   "h": "cm3dvss7h6.1p4vo0gxl4z",
-   "at": "2026-12-11T20:53:10.333Z",
+   "h": "21z84d4n0y7.207jjd0a4oz",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -30541,7 +30556,7 @@
   },
   "[\"3 תפוחים קלופים וחתוכים לקוביות\",\"apple\",\"3count\",\"all\",0]#737154": {
    "h": "j5yxpfzfa2.1r0eru79kkc",
-   "at": "2026-12-11T20:53:10.333Z",
+   "at": "2026-12-17T02:25:16.282Z",
    "strikes": 0,
    "std": 2,
    "picker": true,
@@ -30782,9 +30797,9 @@
   }
  ],
  "meta": {
-  "catalogSize": 1810,
+  "catalogSize": 1803,
   "recipeCount": 65,
-  "at": "2026-12-15T05:07:59.369Z"
+  "at": "2026-12-17T02:25:16.282Z"
  },
  "skipped": {}
 }
