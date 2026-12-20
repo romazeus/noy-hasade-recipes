@@ -1,15 +1,15 @@
-# Recipe links: run of 2026-12-17T02:25:16.282Z
+# Recipe links: run of 2026-12-20T22:24:14.559Z
 
 **Published.**
 
 - live recipes: 65; distinct live lines: 749
 - lines served with products: 664; lines marked not sold or not a shop item: 57
-- verdicts on record: 1617; planted products: 43
+- verdicts on record: 1619; planted products: 43
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 14 items, 10 planted; 1 attempt(s); passed
-- r1-critic-01: 21 items, 10 planted; 1 attempt(s); passed
+- r1-picker-01: 7 items, 11 planted; 1 attempt(s); passed
+- r1-critic-01: 12 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -57,7 +57,7 @@
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1239256 (critic: השורה מבקשת מלח דק, מלדון הוא פתיתים)
 - … 33 more
 
-### the product is not in the catalogue (44)
+### the product is not in the catalogue (45)
 
 - feta product 1104445
 - goat-cheese product 1174562
@@ -93,13 +93,13 @@
 - cauliflower product 270839
 - apple product 557
 - apple product 719561
+- apple product 514693
 - apple product 1056028
 - apple product 1274973
 - pear product 2802
 - blackberry product 531
 - kiwi product 462
-- kiwi product 818336
-- … 4 more
+- … 5 more
 
 ### no product of the ingredient passed (28)
 
@@ -147,7 +147,7 @@
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 601 (critic: השורה מבקשת חצי כרובית, הכמות נקראה כ-1 יחידה)
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 248405 (picker: not named (כרובית שלמה לטאבולה; מוקפא ופרחים חתוכים לא))
 - טאבולה כרובית: "חצי כרובית סגולה" cauliflower product 248405 (picker: not named (כרובית רגילה כתחליף לסגולה; פרחים חתוכים וקפוא לא))
-- טאבולה כרובית: "2 כפות גדושות יוגורט" yogurt-plain product 936686 (picker: not named (יוגורט טבעי לא מתוק; בטעמים, קראנץ', שתיה וקולגן בחוץ))
+- טאבולה כרובית: "2 כפות גדושות יוגורט" yogurt-plain product 936686 (picker: not named (יוגורט טבעי לא מתוק; בטעמים/משקה/טיובים לא))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1013023 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1221575 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
 - קבב דג ברמונדי ישראלי על אפונה וקישואים: "1 כפית מלח דק" salt product 1013023 (picker: not named (מלח דק בלבד))
@@ -242,6 +242,7 @@
 
 ## Products a picker named that are not members (for the next proposal)
 
-- pumpkin "150 גרם דלעת": 125445 דלעת ספגטי
-- cabbage-white "2 כרוב לבן": 560497 כרוב בלאדי למילוי
-- pumpkin "כ-600 גרם דלעת": 125445 דלעת ספגטי
+- yogurt-plain "2 כפות גדושות יוגורט": 900083 גולדן יוגורט בסגנון יווני בצנצנת "הגבנייה"
+- yogurt-plain "2 כפות גדושות יוגורט": 2880 מארז שמיניית יוגורט טבעי 1.7% שומן "דנונה"
+- yogurt-plain "2 כפות גדושות יוגורט": 2878 מארז שמיניית יוגורט טבעי 3% שומן "דנונה"
+- yogurt-plain "2 כפות גדושות יוגורט": 375216 מארז שמיניית יוגורט יווני 6.5% שומן "דנונה"
