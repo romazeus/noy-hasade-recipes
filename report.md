@@ -1,4 +1,4 @@
-# Recipe links: run of 2026-12-20T22:24:14.559Z
+# Recipe links: run of 2026-12-21T18:57:28.016Z
 
 **Published.**
 
@@ -8,8 +8,6 @@
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 7 items, 11 planted; 1 attempt(s); passed
-- r1-critic-01: 12 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -57,7 +55,7 @@
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1239256 (critic: השורה מבקשת מלח דק, מלדון הוא פתיתים)
 - … 33 more
 
-### the product is not in the catalogue (45)
+### the product is not in the catalogue (47)
 
 - feta product 1104445
 - goat-cheese product 1174562
@@ -79,6 +77,7 @@
 - rice product 724576
 - chickpeas-canned product 951381
 - breadcrumbs product 936327
+- breadcrumbs product 25507
 - breadcrumbs product 1012902
 - pine-nuts product 719840
 - almonds-sliced product 719922
@@ -98,8 +97,7 @@
 - apple product 1274973
 - pear product 2802
 - blackberry product 531
-- kiwi product 462
-- … 5 more
+- … 7 more
 
 ### no product of the ingredient passed (28)
 
@@ -239,10 +237,3 @@
 - קורט אגוז מוסקט: רושטי עם תרד מוקפץ וביצת עין, פולנטה עם אספרגוס ופטריות
 - רבע כוס שומשום: סלט כרוב לבן שקדים ושומשום קלוי
 - שערות חלבה: עוגה בחושה עם שמן זית וחלווה
-
-## Products a picker named that are not members (for the next proposal)
-
-- yogurt-plain "2 כפות גדושות יוגורט": 900083 גולדן יוגורט בסגנון יווני בצנצנת "הגבנייה"
-- yogurt-plain "2 כפות גדושות יוגורט": 2880 מארז שמיניית יוגורט טבעי 1.7% שומן "דנונה"
-- yogurt-plain "2 כפות גדושות יוגורט": 2878 מארז שמיניית יוגורט טבעי 3% שומן "דנונה"
-- yogurt-plain "2 כפות גדושות יוגורט": 375216 מארז שמיניית יוגורט יווני 6.5% שומן "דנונה"
