@@ -1,4 +1,4 @@
-# Recipe links: run of 2026-12-21T18:57:28.016Z
+# Recipe links: run of 2026-12-22T21:58:24.147Z
 
 **Published.**
 
@@ -8,6 +8,8 @@
 
 ## The judges, proven on planted errors
 
+- r1-picker-01: 7 items, 10 planted; 1 attempt(s); passed
+- r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -55,7 +57,7 @@
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1239256 (critic: השורה מבקשת מלח דק, מלדון הוא פתיתים)
 - … 33 more
 
-### the product is not in the catalogue (47)
+### the product is not in the catalogue (46)
 
 - feta product 1104445
 - goat-cheese product 1174562
@@ -97,7 +99,7 @@
 - apple product 1274973
 - pear product 2802
 - blackberry product 531
-- … 7 more
+- … 6 more
 
 ### no product of the ingredient passed (28)
 
