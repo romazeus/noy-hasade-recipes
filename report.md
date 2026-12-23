@@ -1,4 +1,4 @@
-# Recipe links: run of 2026-12-22T21:58:24.147Z
+# Recipe links: run of 2026-12-23T17:17:45.164Z
 
 **Published.**
 
@@ -8,8 +8,8 @@
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 7 items, 10 planted; 1 attempt(s); passed
-- r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
+- r1-picker-01: 19 items, 11 planted; 1 attempt(s); passed
+- r1-critic-01: 28 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -146,7 +146,7 @@
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 248405 (picker: not named (כרובית שלמה לטאבולה; מוקפא ופרחים חתוכים לא))
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 601 (critic: השורה מבקשת חצי כרובית, הכמות נקראה כ-1 יחידה)
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 248405 (picker: not named (כרובית שלמה לטאבולה; מוקפא ופרחים חתוכים לא))
-- טאבולה כרובית: "חצי כרובית סגולה" cauliflower product 248405 (picker: not named (כרובית רגילה כתחליף לסגולה; פרחים חתוכים וקפוא לא))
+- טאבולה כרובית: "חצי כרובית סגולה" cauliflower product 248405 (picker: not named (כרובית רגילה תחליף סביר לכרובית סגולה; 8 פרחים מוכנים, 19 מוקפאת))
 - טאבולה כרובית: "2 כפות גדושות יוגורט" yogurt-plain product 936686 (picker: not named (יוגורט טבעי לא מתוק; בטעמים/משקה/טיובים לא))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1013023 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1221575 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
@@ -156,7 +156,7 @@
 - קבב דג ברמונדי ישראלי על אפונה וקישואים: "150 גרם אפונה" peas-frozen product 1183546 (critic: אפונה של יכין היא שימורים, צורה אחרת)
 - מרק עגבניות: "1 ק"ג עגבניות בשלות" tomato product 694 (critic: קילו מכוסה במארז אחד, היה צריך להיכנס לכפתור)
 - פירות מקורמלים עם גלידה וניל: "3 אגסים" pear product 266369 (critic: 3 אגסים ~0.44 ק"ג אבל הוזמן 1 ק"ג במקום חצי קילו)
-- סלט כרובית עם חמוציות ושקדים: "2 ראשי כרובית" cauliflower product 248405 (picker: not named (כרובית טרייה שלמה; 21 פרחים חתוכים מראש, 10 קפוא))
+- סלט כרובית עם חמוציות ושקדים: "2 ראשי כרובית" cauliflower product 248405 (picker: not named (ראש כרובית; 1 מוקפא, 17 פרחים חתוכים מוכנים))
 
 ### a rule error (20)
 
@@ -177,7 +177,7 @@
 - chard product 961646 (member-category: in none of 61)
 - cream-cheese product 948478 (member-name: does not lead with "גבינת שמנת")
 - cream-cheese product 1228012 (member-name: does not lead with "גבינת שמנת")
-- pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 600)
+- pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 800)
 - pumpkin product 3013 (member-provides: provides 1000 g; the shop prints 800)
 - pomegranate product 34477 (member-category: in none of 35)
 
@@ -239,3 +239,7 @@
 - קורט אגוז מוסקט: רושטי עם תרד מוקפץ וביצת עין, פולנטה עם אספרגוס ופטריות
 - רבע כוס שומשום: סלט כרוב לבן שקדים ושומשום קלוי
 - שערות חלבה: עוגה בחושה עם שמן זית וחלווה
+
+## Products a picker named that are not members (for the next proposal)
+
+- pear "3 אגסים": 1255683 מיקס אגסים
