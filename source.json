@@ -8498,6 +8498,16 @@
       "id": "50071",
       "name": "כרוב ניצנים",
       "reason": "כרוב ניצנים, לא כרובית"
+     },
+     {
+      "id": "304673",
+      "name": "כרובית סגולה",
+      "reason": "כרובית סגולה: צבע אחר; השורה 'חצי כרובית לבנה' משתמשת במושג הזה. לשורה הסגולה מושג משלה"
+     },
+     {
+      "id": "930557",
+      "name": "כרובית כתומה",
+      "reason": "כרובית כתומה: צבע אחר; אף שורה לא מבקשת כתומה, והמושג משרת גם 'כרובית לבנה'"
      }
     ]
    },
@@ -10005,6 +10015,35 @@
     "members": [],
     "rejected": [],
     "note": "אין משמשים טריים בקטלוג היום"
+   },
+   "cauliflower-purple": {
+    "label": "כרובית סגולה",
+    "kind": "count",
+    "allowedCategories": [
+     55,
+     725
+    ],
+    "members": [
+     {
+      "id": "304673",
+      "name": "כרובית סגולה",
+      "sale": {
+       "pricingType": "unit",
+       "isPack": false,
+       "isHalf": false,
+       "showPriceBy": "כ-800 גרם ליחידה"
+      },
+      "variant": "סגולה",
+      "provides": {
+       "amount": 1,
+       "unit": "count"
+      },
+      "override": {
+       "provides": "מחיר ליחידה: ראש אחד, כ-800 גרם"
+      }
+     }
+    ],
+    "rejected": []
    }
   },
   "recipes": {
@@ -13756,15 +13795,13 @@
       "mode": "all",
       "links": [
        {
-        "concept": "cauliflower",
+        "concept": "cauliflower-purple",
         "need": {
          "amount": 0.5,
          "unit": "count"
-        },
-        "substitute": true
+        }
        }
-      ],
-      "note": "תחליף: כרובית לבנה במקום סגולה: רק הצבע משתנה"
+      ]
      },
      "חצי ברוקולי": {
       "mode": "all",
@@ -30645,6 +30682,23 @@
    "std": 2,
    "picker": true,
    "critic": true
+  },
+  "[\"חצי כרובית סגולה\",\"cauliflower-purple\",\"1count\",\"all\",0]#304673": {
+   "h": "1s77dvw9sry.1x3fi4u49w3",
+   "at": "2026-12-28T17:49:29.106Z",
+   "strikes": 1,
+   "std": 2,
+   "picker": true,
+   "critic": false,
+   "why": "critic: השורה מבקשת חצי כרובית והכמות נקראה 1 יח׳"
+  },
+  "[\"חצי כרובית סגולה\",\"cauliflower-purple\",\"0.5count\",\"all\",0]#304673": {
+   "h": "kdi6qd303d.l8pwxsk7o9",
+   "at": "2026-12-28T17:50:05.540Z",
+   "strikes": 0,
+   "std": 2,
+   "picker": true,
+   "critic": true
   }
  },
  "plants": [
@@ -30865,9 +30919,9 @@
   }
  ],
  "meta": {
-  "catalogSize": 1811,
+  "catalogSize": 1824,
   "recipeCount": 65,
-  "at": "2026-12-23T17:17:45.164Z"
+  "at": "2026-12-28T17:50:05.540Z"
  },
  "skipped": {}
 }

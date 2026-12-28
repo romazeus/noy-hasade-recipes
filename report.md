@@ -1,15 +1,17 @@
-# Recipe links: run of 2026-12-23T17:17:45.164Z
+# Recipe links: run of 2026-12-28T17:50:05.540Z
 
 **Published.**
 
 - live recipes: 65; distinct live lines: 749
-- lines served with products: 664; lines marked not sold or not a shop item: 57
-- verdicts on record: 1619; planted products: 43
+- lines served with products: 660; lines marked not sold or not a shop item: 57
+- verdicts on record: 1621; planted products: 43
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 19 items, 11 planted; 1 attempt(s); passed
-- r1-critic-01: 28 items, 10 planted; 1 attempt(s); passed
+- r1-picker-01: 8 items, 12 planted; 1 attempt(s); passed
+- r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
+- r2-picker-01: 7 items, 10 planted; 1 attempt(s); passed
+- r2-critic-01: 11 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
 
@@ -57,7 +59,7 @@
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1239256 (critic: השורה מבקשת מלח דק, מלדון הוא פתיתים)
 - … 33 more
 
-### the product is not in the catalogue (46)
+### the product is not in the catalogue (48)
 
 - feta product 1104445
 - goat-cheese product 1174562
@@ -66,6 +68,7 @@
 - black-pepper product 1102529
 - black-pepper-coarse product 1102529
 - black-pepper-ground product 1102540
+- olive-oil product 1136429
 - oats product 931197
 - turmeric product 1102546
 - paprika-sweet product 1102458
@@ -86,6 +89,7 @@
 - walnuts product 718935
 - pistachio-roasted product 719773
 - pecans product 719822
+- pecans-candied product 719830
 - pumpkin-seeds product 719648
 - raisins product 719835
 - cranberries-sweet product 719694
@@ -97,15 +101,14 @@
 - apple product 514693
 - apple product 1056028
 - apple product 1274973
-- pear product 2802
-- blackberry product 531
-- … 6 more
+- … 8 more
 
-### no product of the ingredient passed (28)
+### no product of the ingredient passed (32)
 
 - ניוקי ברוטב תרד קטיפתי עם ברוקולי ולימון: "צנוברים קלויים" pine-nuts (719840: member-gone)
 - בוראטה ואפרסקים צרובים של קיץ: "אפרסקים או נקטרינות של נוי השדה" peach (499: member-gone)
 - בוראטה ואפרסקים צרובים של קיץ: "חופן שקדים פרוסים קלויים" almonds-sliced (719922: member-gone)
+- סלט עלים עם תותים ומוצרלה: "1 כוס פקאן מסוכר שבור לחתיכות גסות" pecans-candied (719830: member-gone)
 - עוגת גבינה מקושטת בפירות הארץ: "פירות יער, ענבים בצבעים, קיווי, משמשים, נקטרינות" nectarine (2580: member-gone)
 - עלי גפן, פלפלונים ובצלים: "30 עלי גפן טריים" vine-leaves-fresh (1152727: member-gone)
 - עלי גפן, פלפלונים ובצלים: "1 כף רסק עגבניות" tomato-paste (1183074: rule)
@@ -128,11 +131,14 @@
 - סלט כרוב לבן שקדים ושומשום קלוי: "שקדים פרוסים" almonds-sliced (719922: member-gone)
 - סלט גזרים צבעונים: "50 גרם גרעיני דלעת" pumpkin-seeds (719648: member-gone)
 - סלט כרובית עם חמוציות ושקדים: "שליש כוס שקדים קלופים" almonds-sliced (719922: member-gone)
+- סלט כרובית עם חמוציות ושקדים: "שליש כוס פקאן סיני" pecans-candied (719830: member-gone)
 - סלט סלק ותפוחי עץ: "50 גרם אגוזי מלך" walnuts (718935: member-gone)
 - סלט ירוקים ופיצוחים: "50 גרם אגוזי מלך" walnuts (718935: member-gone)
 - סלט ירוקים ופיצוחים: "50 גרם גרעיני דלעת קלופים" pumpkin-seeds (719648: member-gone)
+- סלט אנדיב ומנגו: "1 כוס ענבים שחורים" grapes-black (2586: member-gone)
+- סלט אנדיב ומנגו: "חצי כוס של פקאן סיני" pecans-candied (719830: member-gone)
 
-### judged wrong twice: blocked for good (23)
+### judged wrong twice: blocked for good (22)
 
 - מגולגלות חציל במילוי ריקוטה ברוטב עגבניות עשיר: "1-2 חצילים יפים ומוצקים של נוי השדה" eggplant product 867 (critic: חצילונים קטנים למגולגלות של חצילים יפים, וכמות מוטלת בספק)
 - חציל צרוב עם טחינה ירוקה וסלט ירקות ישראלי: "2 חצילים בינוניים" eggplant product 867 (critic: 2 מארזי חצילונים במקום 2 חצילים, כמות לא ברורה)
@@ -146,7 +152,6 @@
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 248405 (picker: not named (כרובית שלמה לטאבולה; מוקפא ופרחים חתוכים לא))
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 601 (critic: השורה מבקשת חצי כרובית, הכמות נקראה כ-1 יחידה)
 - טאבולה כרובית: "חצי כרובית לבנה" cauliflower product 248405 (picker: not named (כרובית שלמה לטאבולה; מוקפא ופרחים חתוכים לא))
-- טאבולה כרובית: "חצי כרובית סגולה" cauliflower product 248405 (picker: not named (כרובית רגילה תחליף סביר לכרובית סגולה; 8 פרחים מוכנים, 19 מוקפאת))
 - טאבולה כרובית: "2 כפות גדושות יוגורט" yogurt-plain product 936686 (picker: not named (יוגורט טבעי לא מתוק; בטעמים/משקה/טיובים לא))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1013023 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
 - עוגה בחושה עם שמן זית וחלווה: "2 גרם מלח דק" salt product 1221575 (picker: not named (מלח דק בלבד; גס, גבישי ומלדון אינם דק))
@@ -158,7 +163,7 @@
 - פירות מקורמלים עם גלידה וניל: "3 אגסים" pear product 266369 (critic: 3 אגסים ~0.44 ק"ג אבל הוזמן 1 ק"ג במקום חצי קילו)
 - סלט כרובית עם חמוציות ושקדים: "2 ראשי כרובית" cauliflower product 248405 (picker: not named (ראש כרובית; 1 מוקפא, 17 פרחים חתוכים מוכנים))
 
-### a rule error (20)
+### a rule error (21)
 
 - spinach product 803 (member-category: in none of 61, 156)
 - spinach product 284476 (member-category: in none of 61, 156)
@@ -179,6 +184,7 @@
 - cream-cheese product 1228012 (member-name: does not lead with "גבינת שמנת")
 - pumpkin product 3007 (member-provides: provides 1700 g; the shop prints 800)
 - pumpkin product 3013 (member-provides: provides 1000 g; the shop prints 800)
+- pear product 2802 (member-by-weight: is sold by weight (both): provides must be by-weight)
 - pomegranate product 34477 (member-category: in none of 35)
 
 ### the critic refused the order (17)
@@ -239,7 +245,3 @@
 - קורט אגוז מוסקט: רושטי עם תרד מוקפץ וביצת עין, פולנטה עם אספרגוס ופטריות
 - רבע כוס שומשום: סלט כרוב לבן שקדים ושומשום קלוי
 - שערות חלבה: עוגה בחושה עם שמן זית וחלווה
-
-## Products a picker named that are not members (for the next proposal)
-
-- pear "3 אגסים": 1255683 מיקס אגסים
