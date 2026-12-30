@@ -1,4 +1,4 @@
-# Recipe links: run of 2026-12-29T18:01:04.303Z
+# Recipe links: run of 2026-12-30T21:24:17.793Z
 
 **Published.**
 
@@ -8,7 +8,7 @@
 
 ## The judges, proven on planted errors
 
-- r1-picker-01: 7 items, 11 planted; 1 attempt(s); passed
+- r1-picker-01: 11 items, 10 planted; 1 attempt(s); passed
 - r1-critic-01: 11 items, 10 planted; 1 attempt(s); passed
 
 ## Plain text, and why
